@@ -473,6 +473,12 @@ h1 span {
 }
 
 
+/* A lone last card fills the row */
+.projects-grid .project-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+
 /* ================================
    FOOTER
 ================================ */
